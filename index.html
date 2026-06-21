@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Only You | انتي فقط</title>
+    <title>Only You | بوتيك احترافي (نسخة تجريبية)</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --primary-color: #111111; /* أسود فاخر مثل البراندات */
-            --accent-color: #c0392b;  /* أحمر غامق للعروض والأسعار */
+            --primary-color: #111111; 
+            --accent-color: #c0392b;  
             --success-color: #2ecc71;
             --bg-color: #fcfcfc;
             --text-color: #222;
@@ -30,7 +30,7 @@
             min-height: 100vh;
         }
 
-        /* شريط الإعلانات العلوى المتحرك مثل الموقع المطلوب */
+        /* شريط الإعلانات العلوي المتحرك */
         .promo-bar {
             background-color: var(--primary-color);
             color: #fff;
@@ -119,7 +119,6 @@
             font-weight: bold;
         }
 
-        /* هيرو سيكشن ناعم وبسيط */
         .hero {
             text-align: center;
             padding: 4rem 1rem;
@@ -165,7 +164,7 @@
 
         .product-card {
             background-color: var(--card-bg);
-            border-radius: 0px; /* ستايل مودرن حاد وبسيط كالمواقع الاحترافية */
+            border-radius: 0px; 
             overflow: hidden;
             box-shadow: 0 2px 8px rgba(0,0,0,0.03);
             display: flex;
@@ -241,7 +240,6 @@
             .add-to-cart-btn { padding: 0.5rem 0.8rem; font-size: 0.8rem; }
         }
 
-        /* النوافذ المنبثقة والمودال */
         .modal {
             position: fixed;
             top: 0;
@@ -312,7 +310,6 @@
         .modal-desc { font-size: 0.9rem; color: #666; line-height: 1.6; margin-bottom: 1.5rem; }
         .modal-price { font-size: 1.4rem; color: var(--accent-color); font-weight: bold; margin-bottom: 1.5rem; }
 
-        /* حقول الفورم الفاخرة */
         .checkout-form-group {
             display: flex;
             flex-direction: column;
@@ -360,8 +357,6 @@
             border-right: 3px solid var(--primary-color);
         }
 
-        .fs-error-msg { color: var(--accent-color); font-size: 0.85rem; margin-top: -5px; display: none; }
-
         .success-box { text-align: center; padding: 30px 20px; }
         .success-box i { font-size: 3.5rem; color: var(--success-color); margin-bottom: 15px; }
         .order-badge {
@@ -375,7 +370,6 @@
             margin: 10px 0;
         }
 
-        /* البانر الجانبي للتصنيفات والسلة */
         .sidebar-panel {
             position: fixed;
             top: 0;
@@ -426,7 +420,6 @@
             color: white;
         }
 
-        /* قنوات التواصل المباشر داخل القائمة الجانبية */
         .sidebar-social-section {
             margin-top: auto;
             padding-top: 1.5rem;
@@ -450,9 +443,7 @@
             align-items: center;
             gap: 10px;
             font-weight: 500;
-        }
-        .social-sidebar-links a:hover {
-            color: var(--accent-color);
+            cursor: default; /* لتبدو كأنها عادية ولكن بدون تأثير ضغط مفاجئ */
         }
 
         .cart-items { flex-grow: 1; overflow-y: auto; }
@@ -481,7 +472,7 @@
         .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.4); z-index: 150; display: none; }
         .overlay.active { display: block; }
 
-        /* أزرار التواصل العائمة أسفل الشاشة لسهولة التواصل السريع */
+        /* أزرار تواصل عائمة للعرض فقط وبدون توجيه خارجي */
         .floating-contact-buttons {
             position: fixed;
             bottom: 20px;
@@ -491,10 +482,7 @@
             gap: 10px;
             z-index: 999;
         }
-        html[dir="ltr"] .floating-contact-buttons {
-            right: auto;
-            left: 20px;
-        }
+        html[dir="ltr"] .floating-contact-buttons { right: auto; left: 20px; }
         .floating-btn {
             width: 50px;
             height: 50px;
@@ -506,10 +494,7 @@
             font-size: 1.5rem;
             box-shadow: 0 4px 10px rgba(0,0,0,0.2);
             text-decoration: none;
-            transition: transform 0.2s;
-        }
-        .floating-btn:hover {
-            transform: scale(1.1);
+            cursor: default;
         }
         .btn-whatsapp { background-color: #25d366; }
         .btn-messenger { background-color: #0084ff; }
@@ -527,14 +512,12 @@
 </head>
 <body>
 
-    <!-- الشريط الترويجي العلوي المتحرك (مثل Heya Boutique) -->
     <div class="promo-bar">
         <div class="promo-track">
-            ✨ شحن سريع لجميع المحافظات | 🛍️ خصومات حصرية لفترة محدودة | 👌 الدفع عند الاستلام والمعاينة قبل الدفع
+            ✨ شحن سريع لجميع الدول العربية | 🛍️ خصومات حصرية لفترة محدودة | 👌 نسخة تجريبية لعرض التصاميم والمميزات الفنية
         </div>
     </div>
 
-    <!-- الهيدر -->
     <header>
         <div class="header-right">
             <button class="menu-btn" onclick="openCategorySidebar()"><i class="fas fa-bars"></i></button>
@@ -549,21 +532,17 @@
         </div>
     </header>
 
-    <!-- الهيرو سيكشن -->
     <section class="hero">
         <h1 id="txt-hero-title">Only You Boutique</h1>
         <p id="txt-hero-desc">وجهتك الأولى للأناقة والتميز والقطع الفريدة</p>
     </section>
 
-    <!-- الفئة المعروضة -->
     <div class="category-title-display" id="current-category-name">كل المنتجات</div>
 
-    <!-- شبكة المنتجات -->
     <main class="products-container" id="products-grid">
-        <!-- يتم توليد المنتجات بالجافا سكريبت -->
+        <!-- يتم التوليد برمجياً -->
     </main>
 
-    <!-- البانر الجانبي للتصنيفات + قنوات التواصل الاجتماعي -->
     <div class="sidebar-panel category-sidebar" id="category-sidebar">
         <div class="sidebar-header">
             <h3 id="txt-sidebar-cat-title">أقسام البوتيك</h3>
@@ -582,38 +561,28 @@
             <li class="category-item" data-cat="bags" onclick="filterCategory('bags', this)">
                 <i class="fas fa-shopping-bag"></i> <span class="cat-name-txt" data-ar="حقائب وشنط" data-en="Bags & Purses">حقائب وشنط</span>
             </li>
-            <li class="category-item" data-cat="offers" onclick="filterCategory('offers', this)">
-                <i class="fas fa-percentage" style="color:var(--accent-color);"></i> <span class="cat-name-txt" data-ar="قسم العروض" data-en="Sale Section" style="color:var(--accent-color);">قسم العروض</span>
-            </li>
         </ul>
 
-        <!-- قسم روابط التواصل الاجتماعي داخل القائمة الجانبية -->
         <div class="sidebar-social-section">
             <h4 id="txt-social-header">تابعنا وتواصل معنا</h4>
             <div class="social-sidebar-links">
-                <!-- استبدل الرابط أدناه برابط صفحة الفيسبوك الخاصة بك -->
-                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook" style="color: #1877f2;"></i> فيسبوك البوتيك</a>
-                <!-- استبدل الرابط أدناه برابط حساب إنستغرام الخاص بك -->
-                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram" style="color: #e1306c;"></i> إنستغرام</a>
-                <!-- استبدل الرقم برقم واتساب الخاص بك مباشرة -->
-                <a href="https://wa.me/201000000000" target="_blank"><i class="fab fa-whatsapp" style="color: #25d366;"></i> واتساب مباشر</a>
+                <a href="javascript:void(0)"><i class="fab fa-facebook" style="color: #1877f2;"></i> فيسبوك البوتيك</a>
+                <a href="javascript:void(0)"><i class="fab fa-instagram" style="color: #e1306c;"></i> إنستغرام</a>
+                <a href="javascript:void(0)"><i class="fab fa-whatsapp" style="color: #25d366;"></i> واتساب مباشر</a>
             </div>
         </div>
     </div>
 
-    <!-- الأزرار العائمة الثابتة أسفل الشاشة للتواصل السريع (مثل المتاجر الذكية) -->
+    <!-- أزرار ثابتة ملغية التوجيه لأغراض العرض فقط -->
     <div class="floating-contact-buttons">
-        <!-- ضع رقم واتساب الخاص بك هنا بدلاً من 201000000000 -->
-        <a href="https://wa.me/201000000000" class="floating-btn btn-whatsapp" target="_blank" title="تواصل عبر واتساب">
+        <a href="javascript:void(0)" class="floating-btn btn-whatsapp" title="واتساب (نسخة تجريبية)">
             <i class="fab fa-whatsapp"></i>
         </a>
-        <!-- ضع رابط ماسنجر الخاص بصفحتك هنا -->
-        <a href="https://m.me/YourPageUsername" class="floating-btn btn-messenger" target="_blank" title="تواصل عبر ماسنجر">
+        <a href="javascript:void(0)" class="floating-btn btn-messenger" title="ماسنجر (نسخة تجريبية)">
             <i class="fab fa-facebook-messenger"></i>
         </a>
     </div>
 
-    <!-- نافذة تفاصيل المنتج -->
     <div class="modal" id="product-modal">
         <div class="modal-content">
             <i class="fas fa-times close-modal" id="close-modal-btn"></i>
@@ -621,81 +590,55 @@
         </div>
     </div>
 
-    <!-- نافذة تفاصيل العنوان وحساب الشحن التلقائي -->
+    <!-- نافذة الشحن مع نظام اختيار البلد التلقائي والعملة المتغيرة -->
     <div class="modal" id="checkout-modal">
         <div class="modal-content" style="max-width: 440px; padding: 25px;">
             <i class="fas fa-times close-modal" id="close-checkout-btn" style="color:#333; background:#eee;" onclick="document.getElementById('checkout-modal').classList.remove('active')"></i>
             <h3 id="txt-checkout-title" style="color:var(--primary-color); margin-bottom:5px;">تفاصيل الشحن والتوصيل</h3>
             
-            <form id="checkout-form" class="checkout-form-group">
-                <input type="text" id="customer-name" name="الاسم" placeholder="الاسم الكامل (اسمين على الأقل)" required>
-                <span id="name-error" class="fs-error-msg"></span>
-
-                <input type="tel" id="customer-phone" name="رقم الهاتف" placeholder="رقم الهاتف المحمول" required>
-                <span id="phone-error" class="fs-error-msg"></span>
+            <form id="checkout-form" class="checkout-form-group" onsubmit="simulateOrderSubmit(event)">
+                <input type="text" id="customer-name" placeholder="الاسم الكامل" required>
+                <input type="tel" id="customer-phone" placeholder="رقم الهاتف مع رمز الدولة" required>
                 
-                <input type="text" id="address-country" name="الدولة" value="مصر" placeholder="الدولة" required>
-                
-                <select id="address-governorate" name="المحافظة" onchange="calculateShipping()" required>
-                    <option value="" disabled selected id="opt-gov-select">اختر المحافظة لتحديد تكلفة الشحن</option>
-                    <option value="القاهرة">القاهرة</option>
-                    <option value="الجيزة">الجيزة</option>
-                    <option value="الإسكندرية">الإسكندرية</option>
-                    <option value="القليوبية">القليوبية</option>
-                    <option value="الشرقية">الشرقية</option>
-                    <option value="الغربية">الغربية</option>
-                    <option value="الدقهلية">الدقهلية</option>
-                    <option value="المنوفية">المنوفية</option>
-                    <option value="دمياط">دمياط</option>
-                    <option value="بورسعيد">بورسعيد</option>
-                    <option value="السويس">السويس</option>
-                    <option value="الإسماعيلية">الإسماعيلية</option>
-                    <option value="الفيوم">الفيوم</option>
-                    <option value="بني سويف">بني سويف</option>
-                    <option value="المنيا">المنيا</option>
-                    <option value="أسيوط">أسيوط</option>
-                    <option value="سوهاج">سوهاج</option>
-                    <option value="قنا">قنا</option>
-                    <option value="الأقصر">الأقصر</option>
-                    <option value="أسوان">أسوان</option>
+                <!-- حقل اختيار الدولة أولاً لتحديث العملة -->
+                <select id="address-country" onchange="updateCountryCurrency()" required>
+                    <option value="EG" selected>مصر (Egypt)</option>
+                    <option value="SA">المملكة العربية السعودية (Saudi Arabia)</option>
+                    <option value="AE">الإمارات العربية المتحدة (UAE)</option>
+                    <option value="KW">الكويت (Kuwait)</option>
+                    <option value="QA">قطر (Qatar)</option>
                 </select>
 
-                <input type="text" id="address-city" name="المدينة / المركز" placeholder="المدينة أو المركز" required>
-                <input type="text" id="address-street" name="الشارع والعمارة" placeholder="اسم الشارع / رقم العمارة والدور" required>
-                <textarea id="customer-address" name="العنوان بالتفصيل" rows="2" placeholder="تفاصيل إضافية أو علامة مميزة بجوارك" required></textarea>
+                <input type="text" id="address-city" placeholder="المدينة / المنطقة" required>
+                <input type="text" id="address-street" placeholder="اسم الشارع / رقم البناية" required>
+                <textarea id="customer-address" rows="2" placeholder="تفاصيل إضافية للعنوان" required></textarea>
                 
                 <button type="button" class="location-share-btn" onclick="shareLiveLocation()">
-                    <i class="fas fa-map-marker-alt"></i> <span id="txt-share-loc">إرسال موقعي الجغرافي من الخريطة (اختياري)</span>
+                    <i class="fas fa-map-marker-alt"></i> <span id="txt-share-loc">تحديد موقعي الجغرافي عبر الخريطة (اختياري)</span>
                 </button>
-                <input type="hidden" id="geo-location-link" name="رابط الخريطة GPS" value="لم يتم الإرفاق">
 
                 <div class="shipping-cost-info" id="shipping-display-box">
-                    تكلفة الشحن لهذه المنطقة: <span id="shipping-cost-val">0</span> جنيه
+                    تكلفة الشحن المتوقعة: <span id="shipping-cost-val">50</span> <span class="current-currency-txt">جنيه</span>
                 </div>
-
-                <input type="hidden" id="hidden-cart-data" name="تفاصيل الطلب الفنية">
-                <input type="hidden" id="hidden-order-id" name="رقم الأوردر الإثبات">
                 
                 <button type="submit" class="checkout-btn" id="txt-send-order">تأكيد طلب الشراء الآن</button>
             </form>
         </div>
     </div>
 
-    <!-- نافذة النجاح وإظهار رقم الحجز -->
     <div class="modal" id="success-modal">
         <div class="modal-content" style="max-width: 400px;">
             <div class="success-box">
                 <i class="fas fa-check-circle"></i>
-                <h2 id="txt-success-title">تم تسجيل طلبك!</h2>
-                <p id="txt-success-desc">رقم الأوردر لإثبات العملية ومطابقته مع المندوب هو:</p>
+                <h2 id="txt-success-title">تم محاكاة الطلب بنجاح!</h2>
+                <p id="txt-success-desc">هذا نموذج تجريبي، رقم الأوردر الافتراضي هو:</p>
                 <div class="order-badge" id="success-order-id">#OU-0000</div>
-                <p style="font-size:0.85rem; color:#888; margin-bottom:15px;" id="txt-success-note">يرجى الاحتفاظ بهذا الرقم.</p>
+                <p style="font-size:0.85rem; color:#888; margin-bottom:15px;" id="txt-success-note">يعمل النظام بشكل كامل عند ربطه بقاعدة البيانات.</p>
                 <button class="checkout-btn" onclick="document.getElementById('success-modal').classList.remove('active')">حسناً</button>
             </div>
         </div>
     </div>
 
-    <!-- سلة الشراء الجانبية -->
     <div class="overlay" id="overlay" onclick="closeAllSidebars()"></div>
     <div class="sidebar-panel cart-sidebar" id="cart-sidebar">
         <div class="sidebar-header">
@@ -712,7 +655,6 @@
         </div>
     </div>
 
-    <!-- الفوتر -->
     <footer>
         <p id="txt-footer">جميع الحقوق محفوظة © Only You Boutique 2026</p>
     </footer>
@@ -720,8 +662,17 @@
     <script>
         let currentLang = 'ar';
         let selectedCategory = 'all';
-        let currentShippingCost = 0;
-        let generatedOrderId = '';
+        
+        // إعدادات العملات وأسعار الشحن الافتراضية لكل دولة
+        const countrySettings = {
+            EG: { currencyAr: "جنيه", currencyEn: "EGP", rate: 1, shipping: 50 },
+            SA: { currencyAr: "ريال", currencyEn: "SAR", rate: 0.08, shipping: 30 },
+            AE: { currencyAr: "درهم", currencyEn: "AED", rate: 0.075, shipping: 25 },
+            KW: { currencyAr: "دينار", currencyEn: "KWD", rate: 0.006, shipping: 3 },
+            QA: { currencyAr: "ريال قطر", currencyEn: "QAR", rate: 0.075, shipping: 30 }
+        };
+
+        let selectedCountry = 'EG';
 
         const translations = {
             ar: {
@@ -732,21 +683,16 @@
                 cartTotalLabel: "الإجمالي الكلي:",
                 checkoutBtn: "متابعة الشراء",
                 footer: "جميع الحقوق محفوظة © Only You Boutique 2026",
-                currency: "جنيه",
                 addToCart: "إضافة إلى الحقيبة",
                 emptyCart: "الحقيبة فارغة حالياً",
                 checkoutTitle: "تفاصيل الشحن والتوصيل",
-                customerName: "الاسم الكامل (اسمين على الأقل)",
-                customerPhone: "رقم الهاتف المحمول",
                 sendOrder: "تأكيد طلب الشراء الآن",
-                successTitle: "تم تسجيل طلبك!",
-                successDesc: "رقم الأوردر لإثبات العملية ومطابقته مع المندوب هو:",
-                successNote: "يرجى الاحتفاظ بهذا الرقم.",
+                successTitle: "تم محاكاة الطلب بنجاح!",
+                successDesc: "هذا نموذج تجريبي، رقم الأوردر الافتراضي هو:",
+                successNote: "يعمل النظام بشكل كامل عند ربطه بقاعدة البيانات.",
                 catSidebarTitle: "أقسام البوتيك",
-                shareLoc: "إرسال موقعي الجغرافي من الخريطة (اختياري)",
-                locSuccess: "📍 تم التقاط موقعك الجغرافي بنجاح!",
-                govSelect: "اختر المحافظة لتحديد تكلفة الشحن",
-                shippingLabel: "تكلفة الشحن لهذه المنطقة:"
+                shareLoc: "تحديد موقعي الجغرافي عبر الخريطة (اختياري)",
+                locSuccess: "📍 تم تحديد الإحداثيات بنجاح!"
             },
             en: {
                 logo: "Only You",
@@ -756,29 +702,25 @@
                 cartTotalLabel: "Grand Total:",
                 checkoutBtn: "Proceed to Checkout",
                 footer: "All Rights Reserved © Only You Boutique 2026",
-                currency: "EGP",
                 addToCart: "Add to Bag",
                 emptyCart: "Your bag is currently empty",
                 checkoutTitle: "Shipping & Delivery Details",
-                customerName: "Full Name (At least 2 words)",
-                customerPhone: "Mobile Phone Number",
                 sendOrder: "Confirm Purchase Now",
-                successTitle: "Order Registered!",
-                successDesc: "Your verification Order ID to match with the courier is:",
-                successNote: "Please save or screenshot this number.",
+                successTitle: "Order Simulated Successfully!",
+                successDesc: "This is a demo, the simulated Order ID is:",
+                successNote: "The system fully functions when connected to a live backend.",
                 catSidebarTitle: "Boutique Categories",
-                shareLoc: "Send live location from Map (Optional)",
-                locSuccess: "📍 Location coordinates captured successfully!",
-                govSelect: "Select governorate for shipping cost",
-                shippingLabel: "Shipping cost for this area:"
+                shareLoc: "Determine location via Map (Optional)",
+                locSuccess: "📍 Coordinates captured successfully!"
             }
         };
 
-        const products = [
+        // أسعار المنتجات الأساسية بالجنيه المصري وسيتم تحويلها ديناميكياً
+        const baseProducts = [
             { 
                 id: 1, 
                 category: "glasses",
-                price: 500, 
+                basePrice: 500, 
                 ar: { title: "نظارة شمسية كورية أنيقة", desc: "نظارات شمس ذات إطار كبير الحجم على الطراز الكوري للنساء، بحماية UV400 عالية الجودة، مضادة للانعكاس." }, 
                 en: { title: "Korean Style Oversized Sunglasses", desc: "Oversized Korean style sunglasses for women with high-quality UV400 protection." }, 
                 image: "image_03128a.jpg" 
@@ -786,7 +728,7 @@
             { 
                 id: 2, 
                 category: "glasses",
-                price: 450, 
+                basePrice: 450, 
                 ar: { title: "نظارة Lumivelle كاجوال رجعية", desc: "قطعة واحدة نظارات شمس إطار مربع صغير للنساء، كاجوال رجعي أنيق لقيادة السيارة وإكسسوارات الشاطئ والسفر." }, 
                 en: { title: "Lumivelle Retro Casual Sunglasses", desc: "1Piece women's small square frame sunglasses retro style." }, 
                 image: "image_031d2c.png" 
@@ -794,6 +736,28 @@
         ];
 
         let cart = [];
+
+        function getCurrencyLabel() {
+            return currentLang === 'ar' ? countrySettings[selectedCountry].currencyAr : countrySettings[selectedCountry].currencyEn;
+        }
+
+        function convertPrice(basePrice) {
+            let converted = basePrice * countrySettings[selectedCountry].rate;
+            return selectedCountry === 'KW' ? converted.toFixed(3) : Math.round(converted);
+        }
+
+        function updateCountryCurrency() {
+            selectedCountry = document.getElementById('address-country').value;
+            let currentShipping = countrySettings[selectedCountry].shipping;
+            document.getElementById('shipping-cost-val').textContent = currentShipping;
+            
+            document.querySelectorAll('.current-currency-txt').forEach(el => {
+                el.textContent = getCurrencyLabel();
+            });
+            
+            displayProducts();
+            updateCartUI();
+        }
 
         function openCategorySidebar() {
             closeCart();
@@ -838,15 +802,11 @@
         const productsGrid = document.getElementById('products-grid');
         function displayProducts() {
             productsGrid.innerHTML = '';
-            const filtered = products.filter(p => selectedCategory === 'all' || p.category === selectedCategory);
+            const filtered = baseProducts.filter(p => selectedCategory === 'all' || p.category === selectedCategory);
             
-            if(filtered.length === 0) {
-                productsGrid.innerHTML = `<p style="text-align:center; color:#999; margin:3rem 0; width:100%;">سيتم توفير منتجات هذا القسم قريباً جداً!</p>`;
-                return;
-            }
-
             filtered.forEach(product => {
                 const langData = product[currentLang];
+                const displayPrice = convertPrice(product.basePrice);
                 const card = document.createElement('div');
                 card.classList.add('product-card');
                 card.innerHTML = `
@@ -855,7 +815,7 @@
                     </div>
                     <div class="product-info">
                         <h3 class="product-title" onclick="openProductModal(${product.id})">${langData.title}</h3>
-                        <div class="product-price">${product.price} ${translations[currentLang].currency}</div>
+                        <div class="product-price">${displayPrice} ${getCurrencyLabel()}</div>
                         <button class="add-to-cart-btn" onclick="addToCart(${product.id})">
                             <i class="fas fa-shopping-bag"></i> ${translations[currentLang].addToCart}
                         </button>
@@ -869,14 +829,15 @@
         const modalBodyContent = document.getElementById('modal-body-content');
 
         function openProductModal(id) {
-            const product = products.find(p => p.id === id);
+            const product = baseProducts.find(p => p.id === id);
             const langData = product[currentLang];
+            const displayPrice = convertPrice(product.basePrice);
             modalBodyContent.innerHTML = `
                 <img src="${product.image}" class="modal-img" alt="${langData.title}">
                 <div class="modal-details">
                     <h2 class="modal-title">${langData.title}</h2>
                     <p class="modal-desc">${langData.desc}</p>
-                    <div class="modal-price">${product.price} ${translations[currentLang].currency}</div>
+                    <div class="modal-price">${displayPrice} ${getCurrencyLabel()}</div>
                     <button class="add-to-cart-btn" onclick="addToCart(${product.id}); closeProductModal();">
                         <i class="fas fa-shopping-bag"></i> ${translations[currentLang].addToCart}
                     </button>
@@ -889,7 +850,7 @@
         document.getElementById('close-modal-btn').addEventListener('click', closeProductModal);
 
         function addToCart(id) {
-            const product = products.find(p => p.id === id);
+            const product = baseProducts.find(p => p.id === id);
             cart.push(product);
             updateCartUI();
             openCart();
@@ -913,7 +874,8 @@
                 cartItemsContainer.innerHTML = `<p style="text-align:center; color:#999; margin-top:2rem;">${translations[currentLang].emptyCart}</p>`;
             } else {
                 cart.forEach((item, index) => {
-                    total += item.price;
+                    let priceVal = parseFloat(convertPrice(item.basePrice));
+                    total += priceVal;
                     const langData = item[currentLang];
                     const itemElement = document.createElement('div');
                     itemElement.classList.add('cart-item');
@@ -921,51 +883,55 @@
                         <img src="${item.image}" class="cart-item-img">
                         <div class="cart-item-details">
                             <div class="cart-item-title">${langData.title}</div>
-                            <div class="cart-item-price">${item.price} ${translations[currentLang].currency}</div>
+                            <div class="cart-item-price">${priceVal} ${getCurrencyLabel()}</div>
                         </div>
                         <i class="fas fa-trash-alt remove-item" onclick="removeFromCart(${index})"></i>
                     `;
                     cartItemsContainer.appendChild(itemElement);
                 });
             }
-            cartTotalPrice.textContent = (total + currentShippingCost) + " " + translations[currentLang].currency;
-        }
-
-        function calculateShipping() {
-            const gov = document.getElementById('address-governorate').value;
-            if (gov === "القاهرة" || gov === "الجيزة") {
-                currentShippingCost = 70;
-            } else if(gov !== "") {
-                currentShippingCost = 100;
+            
+            let currentShipping = countrySettings[selectedCountry].shipping;
+            let finalTotal = cart.length === 0 ? 0 : (total + currentShipping);
+            if (selectedCountry === 'KW' && finalTotal > 0) {
+                cartTotalPrice.textContent = finalTotal.toFixed(3) + " " + getCurrencyLabel();
             } else {
-                currentShippingCost = 0;
-            }
-            document.getElementById('shipping-cost-val').textContent = currentShippingCost;
-            updateCartUI();
-        }
-
-        function generateRandomOrderId() {
-            return `OU-${Math.floor(1000 + Math.random() * 9000)}`;
-        }
-
-        function shareLiveLocation() {
-            const btnText = document.getElementById('txt-share-loc');
-            if (navigator.geolocation) {
-                btnText.textContent = currentLang === 'ar' ? 'جاري استقبال الإحداثيات حياً...' : 'Fetching live coordinates...';
-                navigator.geolocation.getCurrentPosition(function(position) {
-                    const mapLink = `https://www.google.com/maps?q=${position.coords.latitude},${position.coords.longitude}`;
-                    document.getElementById('geo-location-link').value = mapLink;
-                    btnText.innerHTML = translations[currentLang].locSuccess;
-                    document.querySelector('.location-share-btn').style.backgroundColor = 'var(--success-color)';
-                }, function(error) {
-                    btnText.textContent = currentLang === 'ar' ? 'لم نتمكن من تحديد موقعك، اكتب تفاصيل العنوان بدقة.' : 'Unable to find location, please write details.';
-                });
+                cartTotalPrice.textContent = Math.round(finalTotal) + " " + getCurrencyLabel();
             }
         }
 
         function handleCheckout() {
             if (cart.length === 0) return;
             document.getElementById('checkout-modal').classList.add('active');
+        }
+
+        // محاكاة إتمام الطلب تجريبياً دون إرسال بيانات حقيقية
+        function simulateOrderSubmit(e) {
+            e.preventDefault();
+            document.getElementById('checkout-modal').classList.remove('active');
+            
+            let randomId = `OU-${Math.floor(1000 + Math.random() * 9000)}`;
+            document.getElementById('success-order-id').textContent = "#" + randomId;
+            
+            cart = [];
+            updateCartUI();
+            closeCart();
+            
+            document.getElementById('success-modal').classList.add('active');
+            document.getElementById('checkout-form').reset();
+        }
+
+        function shareLiveLocation() {
+            const btnText = document.getElementById('txt-share-loc');
+            if (navigator.geolocation) {
+                btnText.textContent = currentLang === 'ar' ? 'جاري تحديد الإحداثيات حياً...' : 'Fetching live coordinates...';
+                navigator.geolocation.getCurrentPosition(function(position) {
+                    btnText.innerHTML = translations[currentLang].locSuccess;
+                    document.querySelector('.location-share-btn').style.backgroundColor = 'var(--success-color)';
+                }, function(error) {
+                    btnText.textContent = currentLang === 'ar' ? 'يرجى كتابة تفاصيل العنوان يدوياً.' : 'Please enter address manually.';
+                });
+            }
         }
 
         function toggleLanguage() {
@@ -994,11 +960,8 @@
             document.getElementById('txt-footer').textContent = t.footer;
             document.getElementById('txt-sidebar-cat-title').textContent = t.catSidebarTitle;
             document.getElementById('txt-share-loc').textContent = t.shareLoc;
-            document.getElementById('opt-gov-select').textContent = t.govSelect;
             
             document.getElementById('txt-checkout-title').textContent = t.checkoutTitle;
-            document.getElementById('customer-name').placeholder = t.customerName;
-            document.getElementById('customer-phone').placeholder = t.customerPhone;
             document.getElementById('txt-send-order').textContent = t.sendOrder;
 
             document.getElementById('txt-success-title').textContent = t.successTitle;
@@ -1013,74 +976,12 @@
             const activeCatItem = document.querySelector('.category-item.active .cat-name-txt');
             document.getElementById('current-category-name').textContent = activeCatItem.getAttribute('data-' + currentLang);
 
-            displayProducts();
-            updateCartUI();
+            updateCountryCurrency();
         }
 
         document.getElementById('cart-icon-btn').addEventListener('click', openCart);
         displayProducts();
         updateCartUI();
-    </script>
-
-    <!-- ربط أجاكس Formspree والتحقق الصارم -->
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
-    <script>
-        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
-        
-        formspree('initForm', { 
-            formElement: '#checkout-form', 
-            formId: 'xqevzoag', // اترك الـ ID الخاص بك هنا ليستمر استقبال الرسائل على إيميلك
-            onSuccess: function() {
-                document.getElementById('checkout-form').reset();
-                document.getElementById('checkout-modal').classList.remove('active');
-                
-                document.getElementById('success-order-id').textContent = "#" + generatedOrderId;
-                
-                cart = [];
-                currentShippingCost = 0;
-                updateCartUI();
-                closeCart();
-                
-                document.getElementById('success-modal').classList.add('active');
-            }
-        });
-
-        document.getElementById('checkout-form').addEventListener('submit', function(e) {
-            let nameInput = document.getElementById('customer-name').value.trim();
-            let phoneInput = document.getElementById('customer-phone').value.trim();
-            
-            let nameError = document.getElementById('name-error');
-            let phoneError = document.getElementById('phone-error');
-            
-            let egyptPhoneRegex = /^01[0125][0-9]{8}$/;
-            let words = nameInput.split(/\s+/);
-
-            let isValid = true;
-
-            if (words.length < 2 || words[1] === "") {
-                e.preventDefault(); e.stopPropagation();
-                nameError.style.display = 'block';
-                nameError.textContent = currentLang === 'ar' ? 'عذراً! يرجى إدخال اسمين على الأقل.' : 'Error! Please enter at least 2 words.';
-                isValid = false;
-            } else { nameError.style.display = 'none'; }
-
-            if (!egyptPhoneRegex.test(phoneInput)) {
-                e.preventDefault(); e.stopPropagation();
-                phoneError.style.display = 'block';
-                phoneError.textContent = currentLang === 'ar' ? 'رقم الهاتف غير صحيح، يجب أن يتكون من 11 رقماً.' : 'Invalid phone number.';
-                isValid = false;
-            } else { phoneError.style.display = 'none'; }
-
-            if (isValid) {
-                generatedOrderId = generateRandomOrderId();
-                document.getElementById('hidden-order-id').value = generatedOrderId;
-
-                let itemsSummary = cart.map((item, index) => `[${index + 1}] ${item[currentLang].title} (${item.price} ج)`).join(' + ');
-                let grandTotal = cart.reduce((sum, item) => sum + item.price, 0) + currentShippingCost;
-                
-                document.getElementById('hidden-cart-data').value = `رقم الأوردر: #${generatedOrderId} | المنتجات: ${itemsSummary} | الشحن: ${currentShippingCost} ج | الإجمالي الكلي: ${grandTotal} ج`;
-            }
-        }, true);
     </script>
 </body>
 </html>
